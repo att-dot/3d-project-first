@@ -1,26 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
 @import "tailwindcss";
-
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bluish-gradient: linear-gradient(
+    135deg,
+    #f0f8ff,
+    #edf7fe,
+    #eaf6fd,
+    #e6f4fc,
+    #e3f3fc,
+    #e0f2fb,
+    #ddf1fa,
+    #d9eff9,
+    #d6eef8
+  );
+}
+@theme {
+  --font-Inter: "Inter", sans-serif;
+  --font-Montserrat: "Montserrat", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.ddd {
+  top: calc(100%);
+  right: -525px;
+  height: 100vh;
+  width: 500px;
+  background-color: #1d8ab6;
+  filter: blur(1000px);
+  transition: all 0.3s ease-in;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.firstt {
+  animation-name: forFirstt;
+  animation-duration: 0.7s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0, 0.79, 0.09, 0.99);
+}
+.secondd {
+  animation-name: forSecondd;
+  animation-duration: 0.7s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0, 0.79, 0.09, 0.99);
+}
+@keyframes forFirstt {
+  0% {
+    bottom: 0px;
+    left: -400px;
+  }
+  100% {
+    transform: translateX(400px);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes forSecondd {
+  100% {
+    transform: translateX(-400px);
+  }
+}
+.firstt:hover,
+.secondd:hover {
+  transition: all 0.3;
+}
+.texttt {
+  animation-name: forTexttt;
+  animation-duration: 1.5s;
+  animation-delay: 2s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0, 0.79, 0.09, 0.99);
+}
+
+@keyframes forTexttt {
+  100% {
+    opacity: 1;
+  }
 }
